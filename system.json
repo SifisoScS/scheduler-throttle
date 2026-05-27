@@ -1,0 +1,25 @@
+{
+  "system": "task-scheduler",
+  "role": "module",
+  "related": [
+    "scheduler-engine",
+    "scheduler-cron",
+    "scheduler-interval",
+    "scheduler-deadline",
+    "scheduler-recurring",
+    "scheduler-priority"
+  ],
+  "quality": {
+    "typeSafety": 1,
+    "exportCompleteness": 0.7,
+    "documentationDensity": 1,
+    "testPresence": 1,
+    "overallScore": 0.91,
+    "passed": true,
+    "evaluatedAt": "2026-05-27T16:20:20.910Z"
+  },
+  "regressionReport": {
+    "regressionDetected": false,
+    "regressions": []
+  }
+}
